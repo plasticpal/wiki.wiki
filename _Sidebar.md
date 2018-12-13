@@ -1,1 +1,1 @@
-Sidebar
+[Alliances Mining Pact](https://github.com/plasticpal/wiki/wiki/Mining-Agreement)
