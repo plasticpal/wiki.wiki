@@ -21,3 +21,5 @@ The alliances currently party to the agreement are confirmed to be (at time of w
 - [NASA] NASA
 - [SF] Space Force One
 - [USCF] Star Command
+
+[Here is a shortened link to this page](https://v.gd/2kIAu5).
