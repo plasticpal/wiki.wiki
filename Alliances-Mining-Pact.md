@@ -14,13 +14,14 @@ Please scan your target before attacking. If you see this rule violated, please 
 
 The alliances currently party to the agreement are confirmed to be (at time of writing):
 - [DEAD] undead
-- [DV] Misguided Vets (in progress)
+- [DV] Misguided Vets
 - [ELUD] Active Captain
-- [GGG] GANJAGANG? (in progress)
+- [GGG] GANJAGANG?
 - [LOG] Horizon
 - [NASA] NASA
+- [RCC] Reclaimed Core (in progress)
 - [SF] Space Force One
-- [TEC] TEC (in progress)
+- [TEC] TEC
 - [USCF] Star Command
 
 [Here is a shortened link to this page](https://v.gd/2kIAu5).
