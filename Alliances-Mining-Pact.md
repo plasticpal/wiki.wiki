@@ -1,10 +1,8 @@
-~~Three~~ ~~four~~ ~~five~~ ~~eight(?)~~ many major alliances have temporarily agreed to stop attacking mining-type ships, so long as they are not parked on a depleted node and their cargo is protected."Protected" means that the game will not award an attacker the cargo contents. Dedicated mining ships can be upgraded to include additional protected cargo.
+~~Three~~ ~~four~~ ~~five(?)~~ ~~eight~~ Many major alliances have temporarily agreed to stop attacking each others' mining-type ships, so long as they are not parked on a depleted node and so long as their cargo is protected."Protected" means that the game will not award an attacker the cargo contents. (Please scan your target before attacking.) Dedicated mining ships can be upgraded to include additional protected cargo. Mining ships should not be attacked moving to or from a node. Otherwise, mining-type ships may be considered "fair game" under the negotiated Rules of Engagement (RoE).
 
-If either condition (depleted node or unprotected cargo) is present, the ship is considered "fair game" under the negotiated Rules of Engagement (RoE).
+If you see these rules violated, please report the player name and alliance. Please give a first warning and attempt to contact the rogue in PM before retaliating.
 
-Please scan your target before attacking. If you see this rule violated, please report the player name and alliance. Please give a first warning and attempt to contact the rogue in PM before retaliating.
-
-[Mining ships](http://memory-alpha.wikia.com/wiki/Star_Trek:_Fleet_Command#Ships) (with protected cargo) are as follows:
+Mining ships (with protected cargo) are as follows:
 - ECS Fortunate
 - Envoy
 - ECS Horizon
@@ -16,12 +14,14 @@ The alliances currently party to the agreement are confirmed to be (at time of w
 - [DEAD] undead
 - [DV] Misguided Vets
 - [ELUD] Active Captain
-- [GGG] GANJAGANG?
+- [GGG] GANJAGANG
+- [KAOZ] Chaotica 
 - [LOG] Horizon
+- [NAME] namenamenamename
 - [NASA] NASA
-- [RCC] Reclaimed Core (in progress)
+- [RCC] Reclaimed Core
+- [SAS] ShipsAndShields
 - [SF] Space Force One
+- [STID] Mouth Breathers
 - [TEC] TEC
 - [USCF] Star Command
-
-[Here is a shortened link to this page](https://v.gd/2kIAu5).
