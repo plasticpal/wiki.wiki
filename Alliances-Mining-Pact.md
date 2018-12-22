@@ -26,3 +26,4 @@ The alliances currently party to the agreement are confirmed to be (at time of w
 - [STID] Mouth Breathers
 - [TEC] TEC
 - [USCF] Star Command
+- [UTF] United Texas Front
