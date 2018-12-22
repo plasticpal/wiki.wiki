@@ -11,6 +11,7 @@ Mining ships (with protected cargo) are as follows:
 - Valkis
 
 The alliances currently party to the agreement are confirmed to be (at time of writing):
+- [AFT] Alpha Fleet
 - [DEAD] undead
 - [DV] Misguided Vets
 - [ELUD] Active Captain
