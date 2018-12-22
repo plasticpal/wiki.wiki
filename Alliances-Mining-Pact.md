@@ -27,3 +27,5 @@ The alliances currently party to the agreement are confirmed to be (at time of w
 - [TEC] TEC
 - [USCF] Star Command
 - [UTF] United Texas Front
+
+[This is a shortened link to this text](https://v.gd/2kIAu5).
