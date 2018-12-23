@@ -13,6 +13,7 @@ Mining ships (with protected cargo) are as follows:
 The alliances currently party to the agreement are confirmed to be (at time of writing):
 - [AFT] Alpha Fleet
 - [DEAD] undead
+- [DRGN] Dragon Phoenix
 - [DV] Misguided Vets
 - [ELUD] Active Captain
 - [GGG] GANJAGANG
@@ -21,6 +22,7 @@ The alliances currently party to the agreement are confirmed to be (at time of w
 - [NAME] namenamenamename
 - [NASA] NASA
 - [RCC] Reclaimed Core
+- [RIDE] Dragon Riders
 - [SAS] ShipsAndShields
 - [SF] Space Force One
 - [STID] Mouth Breathers
