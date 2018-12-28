@@ -17,7 +17,8 @@ The alliances currently party to the agreement are confirmed to be (at time of w
 - [DV] Misguided Vets
 - [ELUD] Active Captain
 - [GGG] GANJAGANG
-- [KAOZ] Chaotica 
+- [KAOZ] Chaotica
+- [KHAN] Mouth Breathers
 - [LOG] Horizon
 - [NAME] namenamenamename
 - [NASA] NASA
@@ -26,7 +27,6 @@ The alliances currently party to the agreement are confirmed to be (at time of w
 - [SAS] ShipsAndShields
 - [SF] Space Force One
 - [SHDW] ShadowsVoid
-- [STID] Mouth Breathers
 - [TEC] TEC
 - [USCF] Star Command
 - [UFSA] United Americas
