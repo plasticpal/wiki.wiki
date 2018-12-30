@@ -12,6 +12,7 @@ Mining ships (with protected cargo) are as follows:
 
 The alliances currently party to the agreement are confirmed to be (at time of writing):
 - [AFT] Alpha Fleet
+- [AMPN] Ample Nacelles
 - [DEAD] undead
 - [DRGN] Dragon Phoenix
 - [DV] Misguided Vets
@@ -22,6 +23,7 @@ The alliances currently party to the agreement are confirmed to be (at time of w
 - [LOG] Horizon
 - [NAME] namenamenamename
 - [NASA] NASA
+- [OMNI] Omni
 - [RCC] Reclaimed Core
 - [RIDE] Dragon Riders
 - [SAS] ShipsAndShields
