@@ -13,6 +13,7 @@ Mining ships (with protected cargo) are as follows:
 The alliances currently party to the agreement are confirmed to be (at time of writing):
 - [AFT] Alpha Fleet
 - [AMPN] Ample Nacelles
+- [BD] Black Dragons
 - [DEAD] undead
 - [DRGN] Dragon Phoenix
 - [DV] Misguided Vets
